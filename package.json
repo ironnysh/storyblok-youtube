@@ -4,7 +4,7 @@
 	"devDependencies": {
 		"@astro-community/astro-embed-youtube": "^0.5.10",
 		"@astrojs/check": "^0.9.12",
-		"@astrojs/vercel": "^11.0.22",
+		"@astrojs/vercel": "^12.0.0",
 		"@storyblok/api-client": "^0.14.1",
 		"@storyblok/astro": "^11.0.0",
 		"@storyblok/schema": "^0.8.1",
