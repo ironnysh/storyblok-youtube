@@ -5,7 +5,7 @@
 		"@astro-community/astro-embed-youtube": "^0.5.10",
 		"@astrojs/check": "^0.9.12",
 		"@astrojs/vercel": "^12.0.3",
-		"@storyblok/api-client": "^0.14.1",
+		"@storyblok/api-client": "^1.1.0",
 		"@storyblok/astro": "^11.0.0",
 		"@storyblok/schema": "^1.2.0",
 		"astro": "^7.4.12",
